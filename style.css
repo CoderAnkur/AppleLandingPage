@@ -1,0 +1,79 @@
+/* CSS Boilerplate */
+@font-face {
+  font-family: apple;
+  src: url(./sf-pro-text_regular.woff2);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: apple;
+  background: #f9f9f9;
+  color: #222;
+}
+
+nav {
+  display: flex;
+  width: 100%;
+  height: 6%;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  color: #222;
+}
+
+nav h3 {
+  font-weight: 500;
+}
+
+.center {
+  text-align: center;
+  padding: 50px;
+  height: 94%;
+  width: 100%;
+  background-image: url(https://images.unsplash.com/photo-1758348844305-c8351d0d6b45?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+  /* background-position: bottom; */
+  background-size: cover;
+  color: #f9f9f9;
+}
+
+.center h1 {
+  font-size: 50px;
+}
+
+.center h2 {
+  padding: 10px;
+  font-size: 30px;
+  font-weight: 400;
+}
+
+.btns {
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+
+button {
+  font-size: 18px;
+  padding: 15px 23px;
+  border-radius: 50px;
+  border: none;
+  box-shadow: 1px 1px 2.5px rgba(0, 0, 0, 0.3);
+  color: royalblue;
+}
+
+.learn {
+  background-color: #4169e1;
+  color: #f9f9f9;
+}
+
+i {
+  font-size: 22px;
+}
